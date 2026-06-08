@@ -1,0 +1,31 @@
+{
+    "name": "belovai/laravel-schedule-log",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Arpad Belovai",
+            "email": "5740939+belovai@users.noreply.github.com",
+            "role": "Developer"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "Belovai\\ScheduleLog\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Belovai\\ScheduleLog\\ScheduleLogServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "require": {
+        "php": "^8.2",
+        "illuminate/console": "^11.0|^12.0|^13.0",
+        "illuminate/database": "^11.0|^12.0|^13.0",
+        "illuminate/support": "^11.0|^12.0|^13.0"
+    }
+}
